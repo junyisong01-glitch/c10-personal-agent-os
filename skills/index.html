@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>技能库 · 宋俊毅的个人 Agent 系统</title>
+<style>
+  :root{
+    --bg:#0e1116; --card:#161b24; --line:#242c3a; --fg:#e6ebf3; --dim:#93a0b4;
+    --accent:#4ea1ff; --ok:#3ddc97;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+       font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+       -webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:56px 24px 80px}
+  h1{font-size:30px;line-height:1.3;margin:0 0 10px;letter-spacing:.5px}
+  .sub{color:var(--dim);font-size:15px;margin:0 0 6px}
+  .rule{height:1px;background:var(--line);border:0;margin:28px 0}
+  h2{font-size:15px;letter-spacing:2px;color:var(--dim);font-weight:600;margin:0 0 16px;text-transform:uppercase}
+  .grid{display:grid;gap:14px;grid-template-columns:1fr}
+  @media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;transition:.18s}
+  .card:hover{border-color:#33506f;transform:translateY(-1px)}
+  .num{font-size:12px;color:var(--accent);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:1px}
+  .name{font-size:17px;font-weight:600;margin:6px 0 8px}
+  .desc{color:#c3ccda;font-size:14.5px;margin:0 0 10px}
+  .src{color:var(--dim);font-size:12.5px;border-top:1px dashed var(--line);padding-top:9px}
+  .tag{display:inline-block;font-size:11.5px;color:var(--ok);border:1px solid #245c44;background:#12301f;
+       border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px}
+  ul.k{margin:0;padding-left:20px;color:#c3ccda;font-size:14.5px}
+  ul.k li{margin:6px 0}
+  footer{margin-top:40px;color:var(--dim);font-size:12.5px;border-top:1px solid var(--line);padding-top:16px}
+  code{background:#1e2531;border-radius:4px;padding:1px 5px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>我的技能库（L2）</h1>
+  <p class="sub">宋俊毅 · 个人 Agent 系统 · 学号 2025108600351</p>
+  <p class="sub">6 个技能，全部来自 C1–C9 真实用过的方法，每个都写得出「哪一关用出的事」。</p>
+
+  <hr class="rule">
+
+  <h2>技能清单</h2>
+  <div class="grid">
+
+    <div class="card">
+      <div class="num">SKILL-01</div>
+      <div class="name">公开仓库与拿来说明</div>
+      <p class="desc">交付物放公开仓库，配一份「拿来说明」，别人能自己复核。</p>
+      <div class="src">真实来源：C5 / C6 / C8 / C9 的公开仓库</div>
+    </div>
+
+    <div class="card">
+      <div class="num">SKILL-02</div>
+      <div class="name">Vercel 部署上线</div>
+      <p class="desc">把本地网页部署到线上，点开链接就能用，不靠本地文件截图。</p>
+      <div class="src">真实来源：C6 作业助手部署上线</div>
+    </div>
+
+    <div class="card">
+      <div class="num">SKILL-03</div>
+      <div class="name">公众号图文发布</div>
+      <p class="desc">公众号发表图文，并看后台数据判断效果，而不是只看「发出去了」。</p>
+      <div class="src">真实来源：C4-B、C7 的两次发表</div>
+    </div>
+
+    <div class="card">
+      <div class="num">SKILL-04</div>
+      <div class="name">AI 日志留痕<span class="tag">已迭代 v2</span></div>
+      <p class="desc">记下 AI 协作全过程，可复核。v2 新增两条硬规则：引文逐字抄、原文优先于记忆。</p>
+      <div class="src">真实来源：C1–C9 每关 AI 日志 + 2026-11-21 两次引文事故</div>
+    </div>
+
+    <div class="card">
+      <div class="num">SKILL-05</div>
+      <div class="name">KSTAR 复盘循环</div>
+      <p class="desc">S / T / A / R 四步，把一次做事沉淀成一条能复用的能力，重点是 R 里的 ΔR。</p>
+      <div class="src">真实来源：C8 / C9 的周计划与复盘</div>
+    </div>
+
+    <div class="card">
+      <div class="num">SKILL-06</div>
+      <div class="name">提交前必查项</div>
+      <p class="desc">交之前先过清单，别信本地预检的「通过」。同一个原因被拒过三次才总结出来的。</p>
+      <div class="src">真实来源：C4-D / C7 / C3 三次同因拒收</div>
+    </div>
+
+  </div>
+
+  <hr class="rule">
+
+  <h2>这个库是怎么来的</h2>
+  <ul class="k">
+    <li>只收<b>真实用过</b>的方法，有具体关卡和产物可查；不收「看起来有用但从没用过」的空壳。</li>
+    <li>同一个方法用够 3 次才沉淀成技能，模板见 <code>_模板.md</code>。</li>
+    <li>数量底线：至少 5 个真用过的技能 + 每个都有使用记录 + 至少 1 个迭代过（本库 6 个，<code>skill-04</code> 已从 v1 迭代到 v2）。</li>
+  </ul>
+
+  <footer>
+    这一页本身就是 <code>skill-02</code> 的一次真实使用：本地写成单页 → 部署上线 → 用链接当证据。<br>
+    更新于 2026-12-01
+  </footer>
+
+</div>
+</body>
+</html>
