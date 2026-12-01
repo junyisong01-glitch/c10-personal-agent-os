@@ -20,12 +20,12 @@
 ## 使用记录
 
 **使用次数：2 次**
-**最近一次使用：2026-12-01** —— 把自己的技能库索引页 `skills/index.html` 部署到 `https://c10-skill-index.vercel.app`
+**最近一次使用：2026-12-01** —— 把自己的技能库索引页 `宋俊毅_C10_skills/index.html` 部署到 `https://c10-skill-index.vercel.app`
 
 | 日期 | 场景 | 结果 | ΔR（原以为 → 实际） |
 |---|---|---|---|
 | 2026-11-21 | C6《homework-solver-web》上线，用户自己在 Vercel 填 DeepSeek Key | `https://homework-solver-web.vercel.app` 可访问，Key 只进环境变量 | 原以为「部署成功＝上线成功」；实际 `.vercel.app` 在中国大陆打不开，「全球可访问」不等于「我在国内点得开」 |
-| 2026-12-01 | C10 技能库索引页（`skills/index.html`，5,091 B，SKILL-01～06 六张卡）部署上线 | `https://c10-skill-index.vercel.app`，`curl` 200 / 0.66 秒 / 5,091 B，与本地文件字节一致；账号 `junyisong01-2560` | 原以为「部署完看一眼首页就行了」；实际要核到字节数，才知道线上跑的不是旧版本 |
+| 2026-12-01 | C10 技能库索引页（`宋俊毅_C10_skills/index.html`，5,091 B，SKILL-01～06 六张卡）部署上线 | `https://c10-skill-index.vercel.app`，`curl` 200 / 0.66 秒 / 5,091 B，与本地文件字节一致；账号 `junyisong01-2560` | 原以为「部署完看一眼首页就行了」；实际要核到字节数，才知道线上跑的不是旧版本 |
 
 ## 迭代记录
 

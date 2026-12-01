@@ -21,19 +21,19 @@ C10 的考点不是「交一篇文档」，是「交一个会自己进化的系�
 ```
 C10_个人Agent工作区/
 ├── README.md            # L5 入口：我是谁、怎么用
-├── architecture.md      # 本文件：五层架构（必交）
+├── 宋俊毅_C10_architecture.md      # 本文件：五层架构（必交）
 ├── loop/
 │   └── kstar_loop.md    # L3：KSTAR 循环协议
 ├── tools/
 │   └── tools.md         # L4：能调什么、怎么调
-├── skills/              # L2：技能库（每 Skill 一个文件）
+├── 宋俊毅_C10_skills/              # L2：技能库（每 Skill 一个文件）
 │   ├── README.md        #   技能库规则
 │   └── _模板.md         #   Skill 模板
 ├── memory/              # L1：记忆（四层往上抽象）
 │   ├── raw/             #   原始笔记
 │   ├── kstar/           #   KSTAR 经验
 │   └── identity.md      #   身份（最顶层）
-└── usage_log.md         # 使用日志（必交，含 ΔR）
+└── 宋俊毅_C10_usage_log.md         # 使用日志（必交，含 ΔR）
 ```
 
 ## 四、KSTAR 循环（L3 协议）
